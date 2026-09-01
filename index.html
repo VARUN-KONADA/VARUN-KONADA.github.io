@@ -15,44 +15,36 @@
     .then(r => r.text())
     .then(data => document.getElementById('navbar').innerHTML = data);
 </script>   
-    <div class="container">
+    <div class="hero">
 
-    <section class="hero">
-        <h1>Hi, I'm Varun.</h1>
+    <div class="hero-content">
 
-        <p>
-            BTech CSE student learning, building, and thinking.
-        </p>
+        <p class="hero-intro">Hi, I'm</p>
 
-        <p>
+        <h1>Varun<span>.</span></h1>
+
+        <h2>
+            BTech CSE student learning,
+            building, and thinking.
+        </h2>
+
+        <p class="hero-description">
             I like understanding how things work
             and creating things along the way.
         </p>
-    </section>
 
-    <section class="home-section">
-        <h2>What I'm up to</h2>
+        <a href="projects.html" class="hero-button">
+            See what I'm up to
+        </a>
 
-        <p>Studying • Building • Solving • Thinking</p>
-    </section>
+    </div>
 
-    <section class="home-section">
-        <h2>Recent Work</h2>
-
-        <p>
-            I'm currently working on projects and
-            practicing problem solving.
-        </p>
-    </section>
-
-    <section class="home-section">
-        <h2>Scribbles</h2>
-
-        <p>
-            Random thoughts, ideas, and things I'm figuring out.
-        </p>
-    </section>
-
+</div>
+<div class="wave">
+    <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
+        <path d="M0,80 C300,150 400,0 700,80 C1000,160 1100,20 1440,80 L1440,150 L0,150 Z">
+        </path>
+    </svg>
 </div>
 </body>
 </html>

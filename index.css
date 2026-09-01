@@ -1,5 +1,5 @@
 #body{
-    background-color: #d7f8ff;
+    background-color:#f7f9fc;
     margin: 0;
     padding: 0;
 }
@@ -30,7 +30,6 @@
     padding: 5px;
     align-items: center;
     gap: 1rem;
-    margin-bottom: 3px;
 }
 
 .offcanvas{
@@ -66,13 +65,6 @@ p{
     text-decoration: none;
 }
 
-.friends-links{
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    font-size: 18px;
-    color: rgb(0, 0, 0);
-    text-decoration: none;
-}
-
 iframe {
     filter: blur(2px) brightness(0.7);
 
@@ -80,26 +72,6 @@ iframe {
     height: 400px;
     border: none;
     border-radius: 12px;
-}
-.friends div {
-    background-color: rgba(86, 171, 255, 0.1);
-    border: 2px solid rgba(118, 118, 118, 0.5);
-    border-radius: 12px;
-    margin: 15px;
-
-
-    justify-content: space-around;
-    padding: 15px;
-    text-align: center;
-
-
-}
-.friends div p {
-    color: #005864;
-    font-size: 25px;
-    padding: 5px 0;
-    display: flex;
-    justify-content: space-around;
 }
 .card-title{
     text-align: center;
@@ -119,30 +91,83 @@ iframe {
  
 }
 
+/* HERO */
+
 .hero {
+    min-height: 100vh;
+    box-sizing: border-box;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #0b1220;
+    color: #e8eaf0;
     text-align: center;
-    padding: 100px 20px 80px;
+
+    padding: 80px 20px;
+}
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-intro {
+    color: #38d9e8;
+    font-size: 24px;
+    margin-bottom: 5px;
 }
 
 .hero h1 {
-    font-size: 60px;
-    margin-bottom: 20px;
+    font-size: 80px;
+    font-weight: 700;
+    margin: 0;
 }
 
-.hero p {
-    font-size: 20px;
-    max-width: 700px;
-    margin: 10px auto;
+.hero h1 span {
+    color: #38d9e8;
 }
 
-.home-section {
-    max-width: 800px;
-    margin: 60px auto;
-    padding: 20px;
-    text-align: center;
+.hero h2 {
+    font-size: 28px;
+    font-weight: 400;
+    margin: 20px 0;
 }
 
-.home-section h2 {
-    text-align: center;
-    margin-bottom: 20px;
+.hero-description {
+    color: #b8c0d0;
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #38d9e8;
+    color: #0b1220;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px 24px;
+    border-radius: 8px;
+}
+
+.hero-button:hover {
+    background: #3b9cff;
+    color: white;
+}
+
+.wave {
+    height: 100px;
+    overflow: hidden;
+    background: #0b1220;
+    line-height: 0;
+}
+
+.wave svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+}
+
+.wave path {
+    fill: #f7f9fc;
 }
