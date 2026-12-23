@@ -39,12 +39,18 @@
 
     </div>
 
-</div>
 <div class="wave">
-    <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
-        <path d="M0,80 C300,150 400,0 700,80 C1000,160 1100,20 1440,80 L1440,150 L0,150 Z">
-        </path>
-    </svg>
+  <svg viewBox="0 0 1440 150" preserveAspectRatio="none">
+    <defs>
+      <linearGradient id="cyan-blue-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="#5fffea" />
+        <stop offset="100%" stop-color="#40bcff" />
+      </linearGradient>
+    </defs>
+    <!-- Symmetrical S-curve wave -->
+    <path class="gradient-fill" d="M0,75 C240,145 480,5 720,75 C960,145 1200,5 1440,75 L1440,150 L0,150 Z"></path>
+  </svg>
 </div>
+
 </body>
 </html>
